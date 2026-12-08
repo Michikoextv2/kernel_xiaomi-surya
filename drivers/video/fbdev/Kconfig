@@ -1166,6 +1166,8 @@ config FB_I810_I2C
 	depends on FB_I810 && FB_I810_GTF
 	select FB_DDC
 	help
+	  Add DDC/I2C support for i810fb.  This will allow the driver to get
+	  display information, especially for monitors with fickle timings.
 
 config FB_LE80578
 	tristate "Intel LE80578 (Vermilion) support"
